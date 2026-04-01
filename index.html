@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bay Area Decision Wheel 2026</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <label class="picker">
+        <span>Type</span>
+        <select id="typeSelect">
+          <option value="eat" selected>eat</option>
+          <option value="activity">activity</option>
+          <option value="museum">museum</option>
+          <option value="walk/hike">walk/hike</option>
+          <option value="shop">shop</option>
+          <option value="movie">movie</option>
+        </select>
+      </label>
+
+      <section class="wheel-wrap">
+        <div class="pointer-wrap">
+          <div class="wheel-pointer"></div>
+        </div>
+        <div id="wheel" class="wheel"></div>
+        <button id="wheelCenterButton" type="button" class="wheel-center">Spin</button>
+      </section>
+
+      <p id="winnerText" class="winner-text">Spin for a pick.</p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
